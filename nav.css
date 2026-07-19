@@ -1,0 +1,63 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY (for testing) */
+body{
+  min-height:200vh;   /* so you can scroll and see fixed navbar */
+}
+
+/* NAVBAR CONTAINER */
+.box1{
+  position:fixed;
+  top:0;
+  width:100%;
+  background: linear-gradient(45deg,#141e30,#243b55);
+  padding:15px 0;
+  box-shadow:0 3px 10px rgba(0,0,0,0.2);
+  z-index:1000;
+}
+
+/* NAV LIST */
+.box1 ul{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:40px;
+  list-style:none;
+}
+
+/* NAV LINKS */
+.box1 ul li a{
+  text-decoration:none;
+  color:white;
+  font-size:18px;
+  font-weight:500;
+  position:relative;
+  padding:5px 0;
+  transition:0.3s;
+}
+
+/* HOVER UNDERLINE EFFECT */
+.box1 ul li a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0%;
+  height:2px;
+  background:#00ffff;
+  transition:0.3s;
+}
+
+.box1 ul li a:hover::after{
+  width:100%;
+}
+
+.box1 ul li a:hover{
+  color:#00ffff;
+}

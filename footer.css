@@ -1,0 +1,95 @@
+.footer {
+  background: #0a1a3a;
+  color: white;
+  padding: 50px 10%;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.footer-column h3 {
+  color: #E1306C;
+  margin-bottom: 15px;
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+.footer-column p {
+  margin: 8px 0;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-column p:hover {
+  color: #00bfff;
+}
+
+/* Newsletter */
+.newsletter-box {
+  display: flex;
+  margin-top: 10px;
+}
+
+.newsletter-box input {
+  padding: 8px;
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.newsletter-box button {
+  padding: 8px 15px;
+  border: none;
+  background: #ff643d;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-box button:hover {
+  background: #ff5a1f;
+}
+
+/* Social Icons */
+.social-links {
+  margin-top: 15px;
+}
+
+.social-links a {
+  color: oklab(96.55799999999999% 0.00186 -0.00649);
+  font-size: 18px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #00bfff;
+  transform: scale(1.2);
+}
+
+/* Bottom */
+.footer hr {
+  margin: 30px 0 15px;
+  border: 0.5px solid rgba(255,255,255,0.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* DARK MODE SUPPORT */
+body.dark-mode .footer {
+  background: #050f25;
+}
+.fa-linkedin { color: #0077b5; }
+.fa-github { color: #aa7718; }
+.fa-instagram { color: #E1306C; }
+.fa-whatsapp { color: #25D366; }
+.fa-telegram { color: #0088cc; }

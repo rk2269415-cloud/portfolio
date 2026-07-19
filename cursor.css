@@ -1,0 +1,16 @@
+/* hide normal cursor */
+body{
+cursor:none;
+}
+
+/* trail dot style */
+.dot{
+width:10px;
+height:10px;
+background:#00ffff;
+border-radius:50%;
+position:fixed;
+pointer-events:none;
+box-shadow:0 0 10px #00ffff;
+z-index:9999;
+}

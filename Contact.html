@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="Contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="footer.css">
+
+</head>
+
+<body>
+    <div class="cursor-container"></div>
+    <!-- NAVBAR START -->
+    <nav class="box1">
+
+        <div class="logo">MyPortfolio</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="Skills.html">Skills</a></li>
+            <li><a href="project.html">Projects</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+        <div class="test1">
+            <button onclick="setMode('light')">☀</button>
+            <button onclick="setMode('dark')">🌙</button>
+        </div>
+
+    </nav>
+    <section class="contact-section">
+        <div class="container">
+
+            <!-- Left Side -->
+            <div class="contact-left">
+                <h1>contact me</h1>
+                <p>Do you have any projects? I would love to help you.</p>
+
+                <div class="social-links">
+                    <a href="#"><i class="icon">📘</i> Like me on Facebook</a>
+                    <a href="#"><i class="icon">🐦</i> Follow me on Twitter</a>
+                    <a href="#"><i class="icon">📸</i> Follow me on Instagram</a>
+                    <a href="#"><i class="icon">💼</i> Connect on LinkedIn</a>
+                </div>
+            </div>
+
+            <!-- Right Side Image -->
+            <div class="contact-right">
+                <img src="https://images.openai.com/static-rsc-4/1BLDnxnbj9jYM78ViES4KVrb78lJc1g7CQ0vDQEMXstOSMnXfR8f9hiTI4RKBGq7l0BouAfYcnilrJPWxdDKSXuoiNyWlSbFzq53buGjKoNpO2hR0vGdIyCGR-Tp-SjlhglbW-ixxkiEdvfVR2KaA3MRKdJ_wwzE-sDr8LLBT6FlKuvU-bpo4EzjdpeLw1gT?purpose=inline"
+                    alt="profile">
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-container">
+            <h3>Send me an email</h3>
+            <form id="contactForm">
+                <input type="text" placeholder="Name" id="name" required>
+                <input type="email" placeholder="Email" id="email" required>
+                <textarea placeholder="Your Message" id="message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <p id="responseMsg"></p>
+        </div>
+
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>Programs</h3>
+                <p>Web Development</p>
+                <p>Programming</p>
+                <p>DSA Practice</p>
+                <p>Projects</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Service</h3>
+                <p>Portfolio Design</p>
+                <p>Coaching</p>
+                <p>Freelancing</p>
+                <p>Consulting</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email: rajakumar@email.com</p>
+                <p>Phone: +91 9876543210</p>
+                <p>Location: Bihar, India</p>
+            </div>
+
+            <div class="footer-column newsletter">
+                <h3>Newsletter</h3>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+            <p>© 2026 Raja Kumar | All Rights Reserved</p>
+        </div>
+    </footer>
+    <script src="Contact.js"></script>
+</body>
+
+</html>
