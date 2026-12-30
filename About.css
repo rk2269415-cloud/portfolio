@@ -1,50 +1,623 @@
-.about-section{
-    padding:80px 10%;
-    background:#0d0d2b;
-    color:white;
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-.about-container{
-    display:flex;
-    align-items:center;
-    gap:50px;
-    flex-wrap:wrap;
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fc;
+    color: #222;
+    transition: 0.4s;
 }
 
-.about-image img{
-    width:400px;
-    border-radius:10px;
-    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+.about-hero {
+    padding: 100px 8%;
 }
 
-.about-content{
-    max-width:600px;
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
 }
 
-.about-content h2{
-    font-size:40px;
-    margin-bottom:20px;
-    color:#00c6ff;
+/* Profile Image */
+.about-image {
+    position: relative;
+    width: 380px;
+    height: 420px;
+    flex-shrink: 0;
 }
 
-.about-content p{
-    line-height:1.8;
-    margin-bottom:15px;
-    font-size:17px;
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
 }
 
-.about-btn{
-    padding:12px 25px;
-    border:none;
-    background:#00c6ff;
-    color:white;
-    font-size:16px;
-    border-radius:5px;
-    cursor:pointer;
-    transition:0.3s;
+.image-decoration {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 4px solid #6c63ff;
+    border-radius: 20px;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
 }
 
-.about-btn:hover{
-    background:#008cff;
-    transform:scale(1.05);
+/* About Content */
+.about-content {
+    flex: 1;
+}
+
+.small-heading,
+.section-heading span,
+.goal-content span {
+    color: #6c63ff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.about-content h1 {
+    font-size: 42px;
+    margin: 20px 0;
+    line-height: 1.3;
+}
+
+.about-content h1 span {
+    color: #6c63ff;
+}
+
+.about-content h2 {
+    font-size: 23px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+.about-btn {
+    display: inline-block;
+    background: #6c63ff;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #5148d9;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(108,99,255,0.3);
+}
+
+/* Section Heading */
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #777;
+    line-height: 1.7;
+}
+
+/* Journey Section */
+.journey-section,
+.skills-section {
+    padding: 80px 8%;
+}
+
+.journey-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.journey-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.journey-card:hover {
+    transform: translateY(-10px);
+    border-bottom-color: #6c63ff;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.journey-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.journey-card p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.journey-card span {
+    color: #6c63ff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Skills Section */
+.skills-section {
+    background: #eef0ff;
+}
+
+.skills-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-item {
+    background: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.skill-item span {
+    font-size: 35px;
+}
+
+.skill-item h3 {
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+/* Career Goal */
+.goal-section {
+    padding: 90px 10%;
+    text-align: center;
+    background: #252542;
+    color: white;
+}
+
+.goal-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.goal-content h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.goal-content p {
+    color: #ccc;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+.about-footer {
+    background: #171727;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+/* Light Mode */
+body.light-mode {
+    background: #f8f9fc;
+    color: #222;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #151521;
+    color: white;
+}
+
+body.dark-mode .journey-card,
+body.dark-mode .skill-item {
+    background: #252538;
+    color: white;
+}
+
+body.dark-mode .about-content p,
+body.dark-mode .journey-card p,
+body.dark-mode .section-heading p,
+body.dark-mode .about-content h2 {
+    color: #bbb;
+}
+
+body.dark-mode .skills-section {
+    background: #1d1d30;
+}
+
+body.dark-mode .journey-card h3 {
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .about-container {
+        gap: 40px;
+    }
+
+    .about-image {
+        width: 300px;
+        height: 350px;
+    }
+
+    .about-content h1 {
+        font-size: 32px;
+    }
+
+    .journey-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .about-hero {
+        padding: 60px 7%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 250px;
+        height: 290px;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    .about-content h2 {
+        font-size: 19px;
+    }
+
+    .journey-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .goal-content h2 {
+        font-size: 27px;
+    }
+
+    .test1 {
+        margin-top: 10px;
+    }
+}
+
+/* Remove Profile Image Section */
+.about-image {
+    display: none !important;
+}
+
+/* Center About Content */
+.about-container {
+    justify-content: center;
+}
+
+.about-content {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    margin: auto;
+}
+
+/* ===== AZURE BLUE LUXURY THEME ===== */
+
+:root {
+    --navy: #0B2545;
+    --ocean: #134E7C;
+    --azure: #3B82F6;
+    --sky: #93C5FD;
+    --ice: #DBEAFE;
+    --white: #F8FAFF;
+}
+
+/* Main Background */
+
+body {
+    background: var(--white);
+    color: var(--navy);
+}
+
+/* About Hero */
+
+.about-hero {
+    background:
+        radial-gradient(circle at 10% 20%,
+        rgba(59,130,246,0.15), transparent 35%),
+        linear-gradient(135deg,
+        #F8FAFF, #DBEAFE);
+
+    padding: 110px 8%;
+}
+
+/* About Heading */
+
+.about-content h1 {
+    color: var(--navy);
+}
+
+.about-content h1 span {
+    background: linear-gradient(
+        90deg, #134E7C, #3B82F6, #93C5FD
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.about-content h2 {
+    color: var(--ocean);
+}
+
+.about-content p {
+    color: #475569;
+}
+
+.small-heading {
+    color: var(--azure);
+}
+
+/* Buttons */
+
+.about-btn {
+    background: linear-gradient(
+        90deg, #134E7C, #3B82F6
+    );
+    color: white;
+    border-radius: 30px;
+    padding: 15px 30px;
+    box-shadow: 0 8px 20px rgba(59,130,246,0.25);
+}
+
+.about-btn:hover {
+    background: var(--navy);
+    transform: translateY(-5px);
+}
+
+/* Journey Section */
+
+.journey-section {
+    background: linear-gradient(
+        135deg, #0B2545, #134E7C
+    );
+}
+
+.journey-section .section-heading h2 {
+    color: white;
+}
+
+.journey-section .section-heading p {
+    color: var(--sky);
+}
+
+.journey-section .section-heading span {
+    color: var(--sky);
+}
+
+/* Journey Cards */
+
+.journey-card {
+    background: linear-gradient(
+        145deg, #134E7C, #0B2545
+    );
+    border: 1px solid rgba(147,197,253,0.3);
+    border-radius: 18px;
+    color: white;
+    transition: 0.4s;
+}
+
+.journey-card h3 {
+    color: white;
+}
+
+.journey-card p {
+    color: #DBEAFE;
+}
+
+.journey-card span {
+    color: #93C5FD;
+}
+
+.journey-card:hover {
+    transform: translateY(-10px);
+    border-color: #3B82F6;
+    box-shadow: 0 15px 30px rgba(11,37,69,0.3);
+}
+
+/* Skills Section */
+
+.skills-section {
+    background: #DBEAFE;
+}
+
+.skills-section .section-heading h2 {
+    color: var(--navy);
+}
+
+.skills-section .section-heading p {
+    color: var(--ocean);
+}
+
+.skill-item {
+    background: #F8FAFF;
+    border: 1px solid #93C5FD;
+    border-radius: 16px;
+    color: var(--navy);
+    transition: 0.4s;
+}
+
+.skill-item h3 {
+    color: var(--ocean);
+}
+
+.skill-item:hover {
+    background: #0B2545;
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(11,37,69,0.2);
+}
+
+.skill-item:hover h3 {
+    color: white;
+}
+
+/* Career Goal */
+
+.goal-section {
+    background: linear-gradient(
+        120deg, #0B2545, #134E7C, #0B2545
+    );
+    color: white;
+}
+
+.goal-content h2 {
+    color: white;
+}
+
+.goal-content p {
+    color: #DBEAFE;
+}
+
+.goal-content span {
+    color: #93C5FD;
+}
+
+/* Footer */
+
+.about-footer {
+    background: #0B2545;
+    color: #DBEAFE;
+    border-top: 1px solid #134E7C;
+}
+
+/* Remove Image Box */
+
+.about-image {
+    display: none !important;
+}
+
+.about-content {
+    max-width: 850px;
+    width: 100%;
+    text-align: center;
+    margin: auto;
+}
+
+.about-container {
+    justify-content: center;
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+    background: #0B2545;
+    color: #F8FAFF;
+}
+
+body.dark-mode .about-hero {
+    background: linear-gradient(
+        135deg, #0B2545, #134E7C
+    );
+}
+
+body.dark-mode .about-content h1 {
+    color: white;
+}
+
+body.dark-mode .about-content p {
+    color: #DBEAFE;
+}
+
+body.dark-mode .journey-section {
+    background: #0B2545;
+}
+
+body.dark-mode .journey-card {
+    background: #134E7C;
+}
+
+body.dark-mode .skills-section {
+    background: #0B2545;
+}
+
+body.dark-mode .skill-item {
+    background: #134E7C;
+    border-color: #3B82F6;
+}
+
+body.dark-mode .skill-item h3 {
+    color: white;
+}
+
+/* Responsive */
+
+@media(max-width:650px) {
+    .about-hero {
+        padding: 70px 6%;
+    }
+
+    .about-content h1 {
+        font-size: 34px;
+    }
 }

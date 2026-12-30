@@ -1,42 +1,21 @@
-const dots = [];
-const dotCount = 20;
 
-for(let i=0;i<dotCount;i++){
+const cursor = document.createElement("div");
+cursor.className = "custom-cursor";
+cursor.innerHTML = '<i class="fa-solid fa-arrow-pointer"></i>';
 
-let d = document.createElement("div");
-d.className="dot";
-document.body.appendChild(d);
-dots.push(d);
+document.body.appendChild(cursor);
 
-}
-
-let mouseX = 0;
-let mouseY = 0;
-
-document.addEventListener("mousemove",(e)=>{
-mouseX = e.clientX;
-mouseY = e.clientY;
+document.addEventListener("mousemove", (e) => {
+    cursor.style.left = e.clientX + "px";
+    cursor.style.top = e.clientY + "px";
 });
 
-function animate(){
+document.querySelectorAll("a, button, .project-card").forEach(item => {
+    item.addEventListener("mouseenter", () => {
+        cursor.classList.add("active");
+    });
 
-let x = mouseX;
-let y = mouseY;
-
-dots.forEach((dot,index)=>{
-
-dot.style.left = x + "px";
-dot.style.top = y + "px";
-
-let nextDot = dots[index+1] || dots[0];
-
-x += (nextDot.offsetLeft - x) * 0.3;
-y += (nextDot.offsetTop - y) * 0.3;
-
+    item.addEventListener("mouseleave", () => {
+        cursor.classList.remove("active");
+    });
 });
-
-requestAnimationFrame(animate);
-
-}
-
-animate();

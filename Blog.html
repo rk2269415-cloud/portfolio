@@ -1,20 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>My Blog | Raja Kumar</title>
+
     <link rel="stylesheet" href="nav.css">
     <link rel="stylesheet" href="Blog.css">
     <link rel="stylesheet" href="footer.css">
     <link rel="stylesheet" href="cursor.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="Blog.js" defer></script>
+    <script src="cursor.js" defer></script>
 </head>
 
 <body>
-     <div class="cursor-container"></div> 
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-container"></div>
+
 
     <!-- NAVBAR START -->
+
     <nav class="box1">
 
         <div class="logo">MyPortfolio</div>
@@ -22,121 +35,381 @@
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="About.html">About</a></li>
-            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="Blog.html" class="active">Blog</a></li>
             <li><a href="Skills.html">Skills</a></li>
             <li><a href="project.html">Projects</a></li>
             <li><a href="Contact.html">Contact</a></li>
         </ul>
+
         <div class="test1">
-            <button onclick="setMode('light')">☀</button>
-            <button onclick="setMode('dark')">🌙</button>
+            <button onclick="setMode('light')" aria-label="Light mode">☀</button>
+            <button onclick="setMode('dark')" aria-label="Dark mode">🌙</button>
         </div>
 
     </nav>
+
     <!-- NAVBAR END -->
 
 
-<h1>BLOG</h1>
+    <!-- BLOG HERO SECTION -->
 
-<div class="root1">
+    <section class="blog-hero">
 
-    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" class="blog-img">
-    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="blog-img">
-    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="blog-img">
+        <div class="hero-content">
 
-    <p>
-        Hello, my name is Raja Kumar. I am currently pursuing my B.Tech in Computer Science and Engineering from
-        Katihar Engineering College under Bihar Engineering University. When I first took admission in this college
-        and started my classes in the field of computer science, everything was new for me. I did not know much
-        about programming, coding, or how software and websites are created.
+            <span class="hero-tag">MY PERSONAL BLOG</span>
 
-        At the beginning, it felt a little confusing because I had never worked with programming languages before.
-        However, as I slowly started learning the basics of coding and technology, I became very curious and
-        interested in this field.
+            <h1>
+                My Learning <span>Journey</span>
+            </h1>
 
-        Now I enjoy improving my technical skills and learning technologies such as HTML, CSS and JavaScript.
-        My goal is to become a skilled software developer in the future.
-    </p>
+            <p>
+                Every expert was once a beginner.
+                Explore my journey through programming,
+                technology, projects and continuous learning.
+            </p>
 
-</div>
+            <a href="#my-journey" class="hero-btn">
+                Explore My Journey
+                <i class="fas fa-arrow-down"></i>
+            </a>
 
+        </div>
 
-
-
-    <div class="root1">
-       ########## My journey
+    </section>
 
 
-        <p
-            Katihar Engineering College under Bihar Engineering University. When I first took admission in this college
-            and started my classes in the field of computer science, everything was new for me. I did not know much
-            about programming, coding, or how software and websites are created.<br>
+    <!-- INTRODUCTION SECTION -->
 
-            At the beginning, it felt a little confusing because I had never worked with programming languages before.
-            However, as I slowly started learning the basics of coding and technology, I became very curious and
-            interested in this field. Learning new concepts in programming gave me motivation to explore more about
-            computers and software development.<br>
+    <section class="intro-section">
 
-            Now I enjoy spending time improving my technical skills and learning technologies such as HTML, CSS,
-            JavaScript, and other programming languages. Every day I try to understand something new and practice it by
-            creating small projects.<br>
+        <div class="intro-image">
 
-            My journey in computer science has just started, but I am excited to keep learning and growing. My goal is
-            to become a skilled software developer and build useful and creative digital solutions in the future.
-        </p>
-    </div>
-</section>      
+            <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+            alt="Students learning together">
+
+        </div>
+
+
+        <div class="intro-content">
+
+            <span class="section-label">ABOUT MYSELF</span>
+
+            <h2>Hello, I'm <span>Raja Kumar</span></h2>
+
+            <p>
+                I am currently pursuing B.Tech in Computer Science
+                and Engineering from Katihar Engineering College,
+                Bihar.
+            </p>
+
+            <p>
+                When I first joined college, programming and software
+                development were completely new to me. Initially,
+                understanding coding concepts was challenging, but
+                my curiosity motivated me to explore this field.
+            </p>
+
+            <p>
+                Today, I enjoy learning web development, programming
+                languages and database management. I believe that
+                consistent practice and real-world projects are
+                the best ways to improve technical skills.
+            </p>
+
+            <div class="intro-tags">
+                <span>Web Development</span>
+                <span>Programming</span>
+                <span>Technology</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MY JOURNEY SECTION -->
+
+    <section class="journey-section" id="my-journey">
+
+        <div class="section-heading">
+
+            <span class="section-label">MY STORY</span>
+
+            <h2>My Learning <span>Journey</span></h2>
+
+            <p>
+                Small steps, consistent practice and continuous improvement.
+            </p>
+
+        </div>
+
+
+        <div class="journey-timeline">
+
+
+            <!-- STEP 1 -->
+
+            <div class="journey-card">
+
+                <div class="journey-number">01</div>
+
+                <div class="journey-content">
+
+                    <h3>Starting My College Journey</h3>
+
+                    <span>2024 - Beginning of B.Tech</span>
+
+                    <p>
+                        I started my Computer Science Engineering
+                        journey at Katihar Engineering College.
+                        Programming and computer science were new
+                        experiences, and I began learning the basics
+                        of technology.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 2 -->
+
+            <div class="journey-card">
+
+                <div class="journey-number">02</div>
+
+                <div class="journey-content">
+
+                    <h3>Learning Programming</h3>
+
+                    <span>Building Technical Foundations</span>
+
+                    <p>
+                        I started exploring C, Java, HTML and CSS.
+                        Gradually, I learned programming fundamentals,
+                        logical thinking and how websites are created.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 3 -->
+
+            <div class="journey-card">
+
+                <div class="journey-number">03</div>
+
+                <div class="journey-content">
+
+                    <h3>Exploring Web Development</h3>
+
+                    <span>Practical Learning</span>
+
+                    <p>
+                        I began working with HTML, CSS and JavaScript.
+                        I started creating personal websites and small
+                        projects to improve my practical knowledge.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 4 -->
+
+            <div class="journey-card">
+
+                <div class="journey-number">04</div>
+
+                <div class="journey-content">
+
+                    <h3>Working on Projects</h3>
+
+                    <span>Practical Experience</span>
+
+                    <p>
+                        I started developing projects such as a
+                        personal portfolio, weather application and
+                        student database system to apply my knowledge.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP 5 -->
+
+            <div class="journey-card">
+
+                <div class="journey-number">05</div>
+
+                <div class="journey-content">
+
+                    <h3>My Future Goals</h3>
+
+                    <span>Continuous Improvement</span>
+
+                    <p>
+                        My goal is to become a skilled software
+                        developer, strengthen my problem-solving
+                        abilities and build useful real-world
+                        applications.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHAT I AM LEARNING -->
+
+    <section class="learning-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">KEEP LEARNING</span>
+
+            <h2>Technologies I'm <span>Exploring</span></h2>
+
+        </div>
+
+
+        <div class="learning-grid">
+
+            <div class="learning-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML & CSS</h3>
+                <p>Building and designing responsive websites.</p>
+            </div>
+
+            <div class="learning-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Learning interactive and dynamic web development.</p>
+            </div>
+
+            <div class="learning-card">
+                <i class="fas fa-database"></i>
+                <h3>MySQL</h3>
+                <p>Learning database design and SQL queries.</p>
+            </div>
+
+            <div class="learning-card">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+                <p>Improving programming and logical thinking.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FUTURE GOAL SECTION -->
+
+    <section class="goal-section">
+
+        <div class="goal-content">
+
+            <span>MY VISION</span>
+
+            <h2>Learning Today, Building Tomorrow.</h2>
+
+            <p>
+                I believe every line of code is an opportunity
+                to learn something new. My journey has just begun,
+                and I am excited to create meaningful digital
+                solutions in the future.
+            </p>
+
+            <a href="project.html" class="goal-btn">
+                Explore My Projects
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER START -->
 
     <footer class="footer">
+
         <div class="footer-container">
 
             <div class="footer-column">
-                <h3>Programs</h3>
+
+                <h3>Raja Kumar</h3>
+
+                <p>
+                    Computer Science Engineering student
+                    passionate about web development,
+                    programming and technology.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="Skills.html">Skills</a>
+                <a href="project.html">Projects</a>
+                <a href="Contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>My Skills</h3>
+
                 <p>Web Development</p>
-                <p>Programming</p>
-                <p>DSA Practice</p>
-                <p>Projects</p>
+                <p>Java Programming</p>
+                <p>MySQL Database</p>
+                <p>Problem Solving</p>
+
             </div>
 
-            <div class="footer-column">
-                <h3>Service</h3>
-                <p>Portfolio Design</p>
-                <p>Coaching</p>
-                <p>Freelancing</p>
-                <p>Consulting</p>
-            </div>
 
             <div class="footer-column">
+
                 <h3>Contact</h3>
-                <p>Email: rajakumar@email.com</p>
-                <p>Phone: +91 9876543210</p>
+
+                <p>Email: rk2269415@gmail.com</p>
+                <p>Phone: +91 6202865681</p>
                 <p>Location: Bihar, India</p>
-            </div>
 
-            <div class="footer-column newsletter">
-                <h3>Newsletter</h3>
-                <div class="newsletter-box">
-                    <input type="email" placeholder="Enter your email">
-                    <button>Subscribe</button>
-                </div>
-
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
-                    <a href="#"><i class="fab fa-github"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-whatsapp"></i></a>
-                </div>
             </div>
 
         </div>
 
-        <hr>
 
         <div class="footer-bottom">
-            <p>© 2026 Raja Kumar | All Rights Reserved</p>
-        </div>
-    </footer>
-    <script src="cursor.js"></script>
-</body>
 
+            <p>© 2026 Raja Kumar | All Rights Reserved</p>
+
+            <p>Designed & Developed with ❤️</p>
+
+        </div>
+
+    </footer>
+
+    <!-- FOOTER END -->
+
+</body>
 </html>

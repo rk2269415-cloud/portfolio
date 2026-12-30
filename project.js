@@ -1,11 +1,25 @@
-const projects = document.querySelectorAll(".project");
 
-window.addEventListener("scroll", () => {
-projects.forEach(p=>{
-const pos = p.getBoundingClientRect().top;
-if(pos < window.innerHeight - 100){
-p.style.transform="translateY(0)";
-p.style.opacity="1";
+function setMode(mode) {
+
+    if (mode === "dark") {
+        document.body.classList.add("dark-mode");
+        localStorage.setItem("theme", "dark");
+    } else {
+        document.body.classList.remove("dark-mode");
+        localStorage.setItem("theme", "light");
+    }
+
 }
-});
+
+// Load saved theme
+document.addEventListener("DOMContentLoaded", function () {
+
+    const savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "dark") {
+        document.body.classList.add("dark-mode");
+    } else {
+        document.body.classList.remove("dark-mode");
+    }
+
 });

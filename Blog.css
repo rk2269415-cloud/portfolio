@@ -1,70 +1,484 @@
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f5f5f5;
+
+/* =========================
+   RESET
+========================= */
+
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-/* Blog Title */
-h1{
-    padding-top: 59px;
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172b4d;
+    transition: 0.4s;
+}
+
+
+/* =========================
+   BLOG HERO
+========================= */
+
+.blog-hero {
+    min-height: 420px;
+    padding: 130px 8% 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
     text-align: center;
-    margin-top: 40px;
-    font-size: 40px;
-    letter-spacing: 3px;
-    color: rgb(18, 17, 18);
-    text-decoration: underline;
+
+    background: linear-gradient(
+        135deg,
+        #141e30,
+        #243b55
+    );
 }
 
-/* Blog Container */
-.root1{
-    width: 70%;
-    margin: 40px auto;
-    background: rgba(161, 39, 5, 0.375);
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0px 5px 15px rgba(166, 17, 186, 0.2);
+.hero-content {
+    max-width: 750px;
 }
 
-/* Blog Text */
-.root1 p{
-    font-size: 18px;
+.hero-tag {
+    color: #79b9ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #62aaff;
+}
+
+.hero-content p {
+    color: #d2dfef;
+    font-size: 16px;
     line-height: 1.8;
-    color: #333;
-    text-align: justify;
-}
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    background:#f4f4f4;
-    margin:0;
+    margin-bottom: 30px;
 }
 
-h1{
-    text-align:center;
-    margin-top:40px;
-    font-size:40px;
-    color:darkmagenta;
+.hero-btn,
+.goal-btn {
+    display: inline-block;
+    padding: 13px 25px;
+
+    background: #3985db;
+    color: white;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.3s;
 }
 
-.root1{
-    width:70%;
-    margin:40px auto;
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+.hero-btn:hover,
+.goal-btn:hover {
+    background: #2463ad;
+    transform: translateY(-4px);
 }
 
-.blog-img{
-    width:100%;
-    height:300px;
-    object-fit:cover;
-    border-radius:8px;
-    margin-bottom:20px;
+.hero-btn i,
+.goal-btn i {
+    margin-left: 8px;
 }
 
-.root1 p{
-    font-size:18px;
-    line-height:1.8;
-    text-align:justify;
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 35px;
+
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 55px;
+
+    align-items: center;
+}
+
+.intro-image {
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.intro-image img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.intro-image img:hover {
+    transform: scale(1.06);
+}
+
+.section-label {
+    color: #3985db;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.intro-content h2 {
+    font-size: 32px;
+    color: #1b3554;
+    margin: 13px 0 20px;
+}
+
+.intro-content h2 span {
+    color: #3985db;
+}
+
+.intro-content p {
+    color: #68778b;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.intro-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.intro-tags span {
+    background: #e5f0ff;
+    color: #2879c7;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: #1b3554;
+    margin: 12px 0;
+}
+
+.section-heading h2 span {
+    color: #3985db;
+}
+
+.section-heading p {
+    color: #68778b;
+    font-size: 14px;
+}
+
+
+/* =========================
+   JOURNEY TIMELINE
+========================= */
+
+.journey-section {
+    background: #eaf1fa;
+    padding: 85px 7%;
+}
+
+.journey-timeline {
+    max-width: 850px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.journey-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+
+    background: white;
+    padding: 27px;
+
+    border-radius: 14px;
+    border-left: 4px solid #3985db;
+
+    box-shadow: 0 7px 22px rgba(20, 50, 90, 0.06);
+
+    transition: 0.3s;
+}
+
+.journey-card:hover {
+    transform: translateX(8px);
+    box-shadow: 0 12px 28px rgba(20, 50, 90, 0.12);
+}
+
+.journey-number {
+    min-width: 48px;
+    height: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #e5f0ff;
+    color: #2879c7;
+
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.journey-content h3 {
+    color: #1b3554;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.journey-content span {
+    color: #3985db;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.journey-content p {
+    color: #68778b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+
+/* =========================
+   LEARNING SECTION
+========================= */
+
+.learning-section {
+    padding: 85px 7%;
+}
+
+.learning-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.learning-card {
+    background: white;
+    padding: 30px 20px;
+
+    text-align: center;
+    border-radius: 14px;
+
+    border: 1px solid #e4ebf4;
+    box-shadow: 0 8px 25px rgba(20, 50, 90, 0.05);
+
+    transition: 0.3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-9px);
+    border-color: #3985db;
+}
+
+.learning-card i {
+    font-size: 38px;
+    color: #3985db;
+    margin-bottom: 18px;
+}
+
+.learning-card h3 {
+    color: #1b3554;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.learning-card p {
+    color: #68778b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   FUTURE GOAL
+========================= */
+
+.goal-section {
+    padding: 80px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #141e30,
+        #243b55
+    );
+
+    text-align: center;
+}
+
+.goal-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.goal-content > span {
+    color: #79b9ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.goal-content h2 {
+    color: white;
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.goal-content p {
+    color: #c9d7e8;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+    background: #101827;
+    color: #edf4ff;
+}
+
+body.dark-mode .intro-content h2,
+body.dark-mode .section-heading h2,
+body.dark-mode .journey-content h3,
+body.dark-mode .learning-card h3 {
+    color: #edf4ff;
+}
+
+body.dark-mode .intro-content p,
+body.dark-mode .section-heading p,
+body.dark-mode .journey-content p,
+body.dark-mode .learning-card p {
+    color: #b5c2d3;
+}
+
+body.dark-mode .journey-section {
+    background: #152238;
+}
+
+body.dark-mode .journey-card,
+body.dark-mode .learning-card {
+    background: #1b293d;
+    border-color: #30415a;
+}
+
+body.dark-mode .journey-number,
+body.dark-mode .intro-tags span {
+    background: #293e5c;
+    color: #9acaff;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .intro-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .blog-hero {
+        min-height: 380px;
+        padding: 110px 20px 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .intro-section {
+        padding: 55px 20px;
+    }
+
+    .intro-image img {
+        height: 260px;
+    }
+
+    .intro-content h2 {
+        font-size: 27px;
+    }
+
+    .journey-section,
+    .learning-section {
+        padding: 60px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .journey-card {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .journey-content h3 {
+        font-size: 16px;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .goal-content h2 {
+        font-size: 27px;
+    }
+
 }

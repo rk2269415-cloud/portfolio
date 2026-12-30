@@ -1,75 +1,245 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>About Me | MyPortfolio</title>
+
     <link rel="stylesheet" href="nav.css">
     <link rel="stylesheet" href="About.css">
-    <script src="About.js" ></script>
     <link rel="stylesheet" href="cursor.css">
-</head>
-<body>
-     <div class="cursor-container"></div> 
 
+    <script src="About.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-container"></div>
+
+    <!-- Navigation Bar -->
     <nav class="box1">
 
         <div class="logo">MyPortfolio</div>
 
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="About.html">About</a></li>
+            <li><a href="About.html" class="active">About</a></li>
             <li><a href="Blog.html">Blog</a></li>
-            <li><a href="Skills.html">Skills</a></li>
             <li><a href="project.html">Projects</a></li>
             <li><a href="Contact.html">Contact</a></li>
         </ul>
-         </nav>
+
         <div class="test1">
-            <button onclick="setMode('light')">☀</button>
-            <button onclick="setMode('dark')">🌙</button>
-        </div>
-       
-
-   
-<section class="about-section">
-    <div class="about-container">
-
-        <div class="about-image">
-            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="About Image">
+            <button onclick="setMode('light')" aria-label="Light mode">☀</button>
+            <button onclick="setMode('dark')" aria-label="Dark mode">🌙</button>
         </div>
 
-        <div class="about-content">
-            <h2>About Me</h2>
+    </nav>
 
-            <p>
-                Hello, I am <b>Raja Kumar Rajak</b>, a B.Tech student at 
-                <b>Katihar Engineering College, Bihar</b>. I am passionate about 
-                technology, programming, and web development. I enjoy learning 
-                new skills and building creative digital projects.
-            </p>
 
-            <p>
-                My interest lies in developing modern websites and exploring 
-                innovative technologies that can solve real-world problems. 
-                I believe in continuous learning and improving my technical 
-                knowledge every day.
-            </p>
+    <!-- About Hero Section -->
+    <section class="about-hero">
 
-            <p>
-                As an aspiring engineer, my goal is to become a skilled 
-                software developer and contribute to meaningful technology 
-                solutions that make people's lives easier.
-            </p>
+        <div class="about-container">
 
-            <button class="about-btn">Learn More</button>
+            <div class="about-image">
+                <img src="profile.jpg" alt="Raja Kumar Rajak">
+                <div class="image-decoration"></div>
+            </div>
+
+            <div class="about-content">
+
+                <span class="small-heading">GET TO KNOW ME</span>
+
+                <h1>Hello, I'm <span>Raja Kumar Rajak</span></h1>
+
+                <h2>Aspiring Software Developer</h2>
+
+                <p>
+                    I am a B.Tech Computer Science Engineering student
+                    at Katihar Engineering College, Bihar.
+                    I am passionate about technology, programming,
+                    web development and problem-solving.
+                </p>
+
+                <p>
+                    I enjoy learning new technologies and creating
+                    meaningful digital projects. My aim is to improve
+                    my technical knowledge and become a skilled
+                    software engineer.
+                </p>
+
+                <a href="#journey" class="about-btn">Explore My Journey ↗</a>
+
+            </div>
+
         </div>
 
-    </div>
-</section>
+    </section>
 
 
-<script src="cursor.js"></script>
+    <!-- My Journey -->
+    <section class="journey-section" id="journey">
+
+        <div class="section-heading">
+            <span>MY BACKGROUND</span>
+            <h2>My Journey</h2>
+            <p>A little story about my education and ambitions.</p>
+        </div>
+
+        <div class="journey-container">
+
+            <div class="journey-card">
+                <div class="card-icon">🎓</div>
+                <h3>Education</h3>
+                <p>
+                    Currently pursuing B.Tech in Computer Science
+                    Engineering from Katihar Engineering College,
+                    Bihar.
+                </p>
+                <span>2024 - 2028</span>
+            </div>
+
+            <div class="journey-card">
+                <div class="card-icon">💻</div>
+                <h3>Technical Learning</h3>
+                <p>
+                    Learning programming, database management,
+                    web development and modern technologies.
+                </p>
+                <span>Continuous Learning</span>
+            </div>
+
+            <div class="journey-card">
+                <div class="card-icon">🚀</div>
+                <h3>My Ambition</h3>
+                <p>
+                    My dream is to become a professional software
+                    engineer and build useful technology solutions.
+                </p>
+                <span>Future Goal</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Technical Skills -->
+    <section class="skills-section">
+
+        <div class="section-heading">
+            <span>WHAT I KNOW</span>
+            <h2>Technical Skills</h2>
+            <p>Technologies and programming languages I have been learning.</p>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-item">
+                <span>☕</span>
+                <h3>Java</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>🐍</span>
+                <h3>Python</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>⚙️</span>
+                <h3>C Programming</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>🌐</span>
+                <h3>HTML</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>🎨</span>
+                <h3>CSS</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>🗄️</span>
+                <h3>MySQL</h3>
+            </div>
+            <div class="skill-item">
+                <span>📊</span>
+                <h3>MS Excel</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>🧠</span>
+                <h3>DAA</h3>
+            </div>
+
+            <div class="skill-item">
+                <span>💻</span>
+                <h3>DSA</h3>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Career Goal -->
+    <section class="goal-section">
+
+        <div class="goal-content">
+
+            <span>MY VISION</span>
+
+            <h2>Building Today, Creating Tomorrow.</h2>
+
+            <p>
+                I believe that consistency, curiosity and hard work
+                are the keys to success. I want to use my knowledge
+                of programming and technology to solve real-world
+                problems and create something meaningful.
+            </p>
+
+            <a href="project.html" class="about-btn">
+                Explore My Projects ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="about-footer">
+        <p>© 2026 Raja Kumar Rajak | MyPortfolio</p>
+        <p>Designed with ❤️ and Passion for Technology</p>
+    </footer>
+
+
+    <!-- Theme Mode -->
+    <script>
+        function setMode(mode) {
+            document.body.classList.remove("light-mode", "dark-mode");
+            document.body.classList.add(mode + "-mode");
+
+            localStorage.setItem("portfolioMode", mode);
+        }
+
+        const savedMode = localStorage.getItem("portfolioMode") || "light";
+        setMode(savedMode);
+    </script>
+
+    <!-- Cursor Script -->
+    <script src="cursor.js"></script>
 
 </body>
+
 </html>

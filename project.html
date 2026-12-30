@@ -1,18 +1,27 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>My Projects | Raja Kumar</title>
+
     <link rel="stylesheet" href="nav.css">
     <link rel="stylesheet" href="project.css">
-    <script src="project.js"></script>
     <link rel="stylesheet" href="cursor.css">
-</head>
-<body>
-     <div class="cursor-container"></div> 
 
-      <!-- NAVBAR START -->
+    <script src="project.js" defer></script>
+    <script src="cursor.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-container"></div>
+
+    <!-- NAVBAR START -->
     <nav class="box1">
 
         <div class="logo">MyPortfolio</div>
@@ -22,59 +31,205 @@
             <li><a href="About.html">About</a></li>
             <li><a href="#">Blog</a></li>
             <li><a href="Skills.html">Skills</a></li>
-            <li><a href="project.html">Projects</a></li>
+            <li><a href="project.html" class="active">Projects</a></li>
             <li><a href="Contact.html">Contact</a></li>
         </ul>
+
         <div class="test1">
-            <button onclick="setMode('light')">☀</button>
-            <button onclick="setMode('dark')">🌙</button>
+            <button onclick="setMode('light')" aria-label="Light mode">☀</button>
+            <button onclick="setMode('dark')" aria-label="Dark mode">🌙</button>
         </div>
 
     </nav>
     <!-- NAVBAR END -->
-<section class="project-timeline">
 
-<h1 class="title">My Projects</h1>
 
-<div class="timeline">
+    <!-- PROJECT SECTION START -->
+    <section class="project-section">
 
-<div class="project">
-<span class="dot"></span>
-<h3>Agriculture Crop Information Website</h3>
-<p>Simple website that shows information about crops like wheat, rice and maize.</p>
-</div>
+        <div class="project-heading">
+            <span class="small-title">MY WORK</span>
 
-<div class="project">
-<span class="dot"></span>
-<h3>Smart Farming Concept Page</h3>
-<p>A concept webpage explaining how technology like IoT and sensors help farmers.</p>
-</div>
+            <h1>My <span>Projects</span></h1>
 
-<div class="project">
-<span class="dot"></span>
-<h3>Weather for Farmers</h3>
-<p>A basic weather information page designed to help farmers check conditions.</p>
-</div>
+            <p>
+                Explore my projects, creative ideas and practical
+                experience in web development and technology.
+            </p>
+        </div>
 
-<div class="project">
-<span class="dot"></span>
-<h3>Student Portfolio Website</h3>
-<p>Personal portfolio website created using HTML and CSS.</p>
-</div>
 
-<div class="project">
-<span class="dot"></span>
-<h3>Future Project</h3>
-<p>Planning to build a smart agriculture monitoring system using technology.</p>
-</div>
+        <!-- PROJECT CARDS -->
+        <div class="project-grid">
 
-</div>
 
-</section>
+            <!-- PROJECT 1 -->
+            <div class="project-card">
 
-</section>
-<script src="project.js"></script>
-<script src="cursor.js"></script>
+                <div class="project-number">01</div>
+
+                <div class="project-icon">🌾</div>
+
+                <h2>Agriculture Crop Information</h2>
+
+                <p>
+                    A website providing useful information about
+                    different crops such as wheat, rice and maize.
+                    Designed to make agricultural information easy
+                    to understand.
+                </p>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <div class="project-number">02</div>
+
+                <div class="project-icon">🚜</div>
+
+                <h2>Smart Farming Concept</h2>
+
+                <p>
+                    A concept webpage explaining how modern
+                    technologies such as IoT and sensors can
+                    improve farming and agricultural productivity.
+                </p>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>IoT Concepts</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project-card">
+
+                <div class="project-number">03</div>
+
+                <div class="project-icon">🌤️</div>
+
+                <h2>Weather Application</h2>
+
+                <p>
+                    A weather application that displays real-time
+                    weather information using an API. Users can
+                    search for weather conditions by city.
+                </p>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>API</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+            <div class="project-card">
+
+                <div class="project-number">04</div>
+
+                <div class="project-icon">💻</div>
+
+                <h2>Personal Portfolio Website</h2>
+
+                <p>
+                    A personal portfolio website showcasing my
+                    education, technical skills, projects and
+                    contact information using modern web design.
+                </p>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+
+            </div>
+
+
+            <!-- PROJECT 5 -->
+            <div class="project-card">
+
+                <div class="project-number">05</div>
+
+                <div class="project-icon">🗄️</div>
+
+                <h2>Student Database System</h2>
+
+                <p>
+                    A database project designed to store and
+                    manage student information using MySQL
+                    and frontend technologies.
+                </p>
+
+                <div class="tech-stack">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>MySQL</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+
+            </div>
+
+
+            <!-- PROJECT 6 -->
+            <div class="project-card future-card">
+
+                <div class="project-number">06</div>
+
+                <div class="project-icon">🚀</div>
+
+                <h2>Upcoming Projects</h2>
+
+                <p>
+                    Exploring new technologies and planning
+                    to develop innovative projects using
+                    web development, databases and AI.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Learning</span>
+                    <span>Innovation</span>
+                </div>
+
+                <span class="project-link upcoming">Coming Soon</span>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- PROJECT SECTION END -->
+
+
+    <!-- FOOTER -->
+    <footer class="project-footer">
+        <p>© 2026 Raja Kumar | Designed & Developed with ❤️</p>
+    </footer>
+
 
 </body>
 </html>
